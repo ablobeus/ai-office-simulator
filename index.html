@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Office Simulator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="regular">
+  <div class="app">
+    <main class="stage">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-icon" id="brandIcon">🏢</span>
+          <div>
+            <div class="office-name" id="officeName">AI Office</div>
+            <div class="subtitle">AI Office Simulator</div>
+          </div>
+        </div>
+        <div class="theme-switch" role="group" aria-label="Office theme">
+          <button data-theme-btn="medieval">🏰 Medieval</button>
+          <button data-theme-btn="regular">🏢 Regular</button>
+          <button data-theme-btn="futuristic">🚀 Futuristic</button>
+        </div>
+        <span class="mode-badge" id="modeBadge">Demo mode</span>
+      </header>
+      <div class="canvas-wrap">
+        <canvas id="office"></canvas>
+        <div class="hint">Click a character to see their profile</div>
+      </div>
+    </main>
+
+    <aside class="panel">
+      <section class="card">
+        <h2>Goal for the Manager</h2>
+        <textarea id="goal" rows="3" placeholder="e.g. Write a marketing plan for a small coffee shop"></textarea>
+        <div class="chips" id="examples"></div>
+        <button class="primary" id="runBtn">Start working</button>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Team <span class="count" id="teamCount"></span></h2>
+          <div class="hire">
+            <select id="hireRole" aria-label="Role to hire">
+              <option>Researcher</option><option>Writer</option><option>Coder</option><option>Designer</option>
+              <option>Critic</option><option>Analyst</option><option>Marketer</option><option>Planner</option>
+            </select>
+            <button id="hireBtn">+ Hire</button>
+          </div>
+        </div>
+        <ul class="team" id="team"></ul>
+      </section>
+
+      <section class="card result-card" id="resultCard" hidden>
+        <div class="card-head">
+          <h2>Result</h2>
+          <button id="copyBtn">Copy</button>
+        </div>
+        <div class="result" id="result"></div>
+      </section>
+
+      <section class="card">
+        <h2>Activity</h2>
+        <ol class="log" id="log"></ol>
+      </section>
+
+      <section class="card">
+        <details id="settings">
+          <summary>Settings</summary>
+          <label class="row"><input type="checkbox" id="demoToggle" checked /> Demo mode (fake answers, no API key needed)</label>
+          <label class="field">Claude API key
+            <input type="password" id="apiKey" placeholder="sk-ant-..." autocomplete="off" />
+          </label>
+          <label class="row"><input type="checkbox" id="rememberKey" /> Remember the key in this browser</label>
+          <p class="note">The key goes straight from your browser to the Claude API. Use it only on your own computer.</p>
+          <p class="note" id="modelsNote"></p>
+        </details>
+      </section>
+    </aside>
+  </div>
+
+  <dialog id="profile">
+    <form method="dialog" class="profile">
+      <div class="profile-head">
+        <canvas id="portrait" width="120" height="120"></canvas>
+        <div>
+          <h3 id="pName"></h3>
+          <div class="ptitle" id="pTitle"></div>
+          <div class="pstatus" id="pStatus"></div>
+        </div>
+      </div>
+      <p id="pPersonality"></p>
+      <h4>Memory</h4>
+      <ul id="pMemory"></ul>
+      <h4>Task history</h4>
+      <div id="pHistory"></div>
+      <div class="profile-actions">
+        <button type="button" class="danger" id="fireBtn">Fire</button>
+        <button value="close" class="primary">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/core.js"></script>
+  <script src="js/themes.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/sim.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+// Theme palettes and names. The renderer reads everything visual from here.
+OS.THEMES = {
+  medieval: {
+    id: "medieval",
+    name: "Medieval",
+    icon: "🏰",
+    officeName: "The Quill & Crown Keep",
+    bg: "#140f0a",
+    floor: {
+      manager: ["#7b5a3c", "#71523a"],
+      meeting: ["#6f6a63", "#67625b"],
+      lounge: ["#7a5b3e", "#6e5035"],
+      floor: ["#5d5852", "#55504a"],
+    },
+    grid: "rgba(20,12,6,0.45)",
+    wallL: "#6a625a",
+    wallR: "#78716a",
+    trim: "#3e352c",
+    edge: "#2b241d",
+    desk: "#8b5a2b",
+    wood: "#6e4420",
+    metal: "#9a9a9a",
+    accent: "#d4a72c",
+    glow: "#ffb347",
+    glow2: "#b06cff",
+    text: "#f3e6c8",
+    label: "#f0d99a",
+    labels: { manager: "Lord's Chamber", meeting: "War Council", lounge: "Tavern", floor: "Scriptorium" },
+    door: "Castle Gate",
+    lighting: "warm",
+  },
+  regular: {
+    id: "regular",
+    name: "Regular",
+    icon: "🏢",
+    officeName: "Bright Ideas Co.",
+    bg: "#c9d3df",
+    floor: {
+      manager: ["#c9a77c", "#c09e72"],
+      meeting: ["#b8c4d6", "#afbbce"],
+      lounge: ["#e6dfd3", "#dcd4c7"],
+      floor: ["#9aa7b8", "#94a1b3"],
+    },
+    grid: "rgba(0,0,0,0.07)",
+    wallL: "#e4e0d8",
+    wallR: "#f1ede6",
+    trim: "#8c97a6",
+    edge: "#5f6978",
+    desk: "#e9dcc6",
+    wood: "#b98a55",
+    metal: "#59616d",
+    accent: "#3b82f6",
+    glow: "#5ec8ff",
+    glow2: "#ffcc4d",
+    text: "#1f2833",
+    label: "#4a5566",
+    labels: { manager: "Manager", meeting: "Meeting Room", lounge: "Break Room", floor: "Open Office" },
+    door: "Elevator",
+    lighting: "bright",
+  },
+  futuristic: {
+    id: "futuristic",
+    name: "Futuristic",
+    icon: "🚀",
+    officeName: "NEXUS-7 Station",
+    bg: "#04050c",
+    floor: {
+      manager: ["#1b2138", "#171c31"],
+      meeting: ["#141b2e", "#11182a"],
+      lounge: ["#1d1832", "#19142b"],
+      floor: ["#10151f", "#0d121b"],
+    },
+    grid: "rgba(0,229,255,0.22)",
+    wallL: "#111829",
+    wallR: "#162036",
+    trim: "#00e5ff",
+    edge: "#03060c",
+    desk: "#dfe8f2",
+    wood: "#8fa3b8",
+    metal: "#8fa3b8",
+    accent: "#00e5ff",
+    glow: "#00e5ff",
+    glow2: "#ff3df2",
+    text: "#d7f9ff",
+    label: "#00e5ff",
+    labels: { manager: "Command Deck", meeting: "Holo Conference", lounge: "Recharge Bay", floor: "Workpods" },
+    door: "Teleporter",
+    lighting: "neon",
+  },
+};
+
+OS.THEME_IDS = ["medieval", "regular", "futuristic"];
+
+// Props the Environment AI may place. Each theme draws them in its own style.
+OS.PROPS = ["plant", "lamp", "bookshelf", "statue", "cabinet", "fountain", "server", "trophy"];
+OS.ZONES = ["manager", "meeting", "lounge", "floor"];
+OS.LIGHTING = ["warm", "bright", "dim", "neon"];
+
+OS.PROP_NAMES = {
+  medieval: { plant: "herb pot", lamp: "candelabra", bookshelf: "tome shelf", statue: "suit of armor", cabinet: "chest", fountain: "stone well", server: "crystal ball", trophy: "golden chalice" },
+  regular: { plant: "plant", lamp: "floor lamp", bookshelf: "bookshelf", statue: "sculpture", cabinet: "filing cabinet", fountain: "water cooler", server: "printer", trophy: "award trophy" },
+  futuristic: { plant: "bio-luminescent plant", lamp: "light pillar", bookshelf: "data archive", statue: "hologram projector", cabinet: "storage pod", fountain: "plasma fountain", server: "server rack", trophy: "floating crystal" },
+};
