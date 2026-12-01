@@ -15,6 +15,23 @@ There are three themes, and you can switch between them at any time, even while 
 | Critic | Knight inspector | Quality reviewer | Audit bot |
 | Coder | Rune wizard | Software engineer | Netrunner |
 
+## Screenshots
+
+### 🏰 Medieval: The Quill & Crown Keep
+Stone walls, torches and banners. Morgan wears a crown, Ada is a hooded librarian-monk, and Rex is a knight inspector.
+
+![Medieval theme](docs/theme-medieval.png)
+
+### 🏢 Regular: Bright Ideas Co.
+A modern open office. Here the team is in a kickoff meeting while Morgan explains the plan.
+
+![Regular theme](docs/theme-regular.png)
+
+### 🚀 Futuristic: NEXUS-7 Station
+A neon space station. Ada is a scanner drone, Quill and Rex are androids, and the meeting room has a hologram table.
+
+![Futuristic theme](docs/theme-futuristic.png)
+
 ## How to run it
 
 Nothing needs to be installed. Pick one:
